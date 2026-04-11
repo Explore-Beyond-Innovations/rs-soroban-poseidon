@@ -1,10 +1,6 @@
 [workspace]
 resolver = "2"
-members = [
-    ".",
-    "tests/poseidon_contract",
-    "tests/poseidon2_contract",
-]
+members = [".", "tests/poseidon_contract", "tests/poseidon2_contract"]
 
 [workspace.package]
 version = "25.0.1"
@@ -14,7 +10,7 @@ rust-version = "1.84.0"
 license = "Apache-2.0"
 
 [workspace.dependencies]
-soroban-sdk = "25.3.0"
+soroban-sdk = "26.0.0-rc.1"
 soroban-poseidon = { path = "." }
 
 [package]
